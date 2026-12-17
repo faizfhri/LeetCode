@@ -16,7 +16,6 @@ LANGS = {
     ".sql": "SQL", ".sh": "Bash",
 }
 
-
 def find_problems():
     problems = []
     if not os.path.isdir(SOLUTIONS_DIR):
@@ -32,14 +31,12 @@ def find_problems():
     problems.sort(key=lambda p: (p[0] is None, p[0] or 0, p[1]))
     return problems
 
-
 def build_table(problems):
     if not problems:
         return "No solutions yet. The first one will show up here after the next sync."
-    rows = ["| # | Problem | Solution | Language |", "|---|---|---|---|"]
+    rows = ["| Problem | Solution | Language |", "|---|---|---|"]
     for number, slug, dirpath, code in problems:
         title = slug.replace("-", " ").title()
-        num = str(number) if number is not None else "-"
         links, langs = [], []
         for f in code:
             rel = os.path.relpath(os.path.join(dirpath, f), ROOT).replace(os.sep, "/")
@@ -48,11 +45,10 @@ def build_table(problems):
             if lang not in langs:
                 langs.append(lang)
         rows.append(
-            f"| {num} | [{title}](https://leetcode.com/problems/{slug}/) "
+            f"| [{title}](https://leetcode.com/problems/{slug}/) "
             f"| {'<br>'.join(links)} | {', '.join(langs)} |"
         )
     return f"Solved so far: **{len(problems)}**\n\n" + "\n".join(rows)
-
 
 def main():
     with open(README, encoding="utf-8") as fh:
