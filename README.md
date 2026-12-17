@@ -27,5 +27,11 @@ A rough order I'm following to rebuild the fundamentals:
 ## Solutions
 
 <!-- SOLUTIONS-TABLE:START -->
-No solutions yet. The first one will show up here after the next sync.
+Solved so far: **3**
+
+| Problem | Solution | Language |
+|---|---|---|
+| [Running Sum Of 1D Array](https://leetcode.com/problems/running-sum-of-1d-array/) | [solution.py](solutions/1603-running-sum-of-1d-array/solution.py) | Python |
+| [Add Two Integers](https://leetcode.com/problems/add-two-integers/) | [solution.cpp](solutions/2383-add-two-integers/solution.cpp) | C++ |
+| [Root Equals Sum Of Children](https://leetcode.com/problems/root-equals-sum-of-children/) | [solution.py](solutions/2384-root-equals-sum-of-children/solution.py) | Python |
 <!-- SOLUTIONS-TABLE:END -->
