@@ -9,6 +9,11 @@
     "title": "Fizz Buzz",
     "difficulty": "Easy"
   },
+  "middle-of-the-linked-list": {
+    "number": 876,
+    "title": "Middle of the Linked List",
+    "difficulty": "Easy"
+  },
   "number-of-steps-to-reduce-a-number-to-zero": {
     "number": 1342,
     "title": "Number of Steps to Reduce a Number to Zero",
