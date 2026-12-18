@@ -29,12 +29,12 @@ A rough order I'm following to rebuild the fundamentals:
 <!-- SOLUTIONS-TABLE:START -->
 Solved so far: **6**
 
-| Problem | Solution | Language |
-|---|---|---|
-| [Fizz Buzz](https://leetcode.com/problems/fizz-buzz/) | [solution.py](solutions/0412-fizz-buzz/solution.py) | Python |
-| [Number Of Steps To Reduce A Number To Zero](https://leetcode.com/problems/number-of-steps-to-reduce-a-number-to-zero/) | [solution.py](solutions/1444-number-of-steps-to-reduce-a-number-to-zero/solution.py) | Python |
-| [Running Sum Of 1D Array](https://leetcode.com/problems/running-sum-of-1d-array/) | [solution.py](solutions/1603-running-sum-of-1d-array/solution.py) | Python |
-| [Richest Customer Wealth](https://leetcode.com/problems/richest-customer-wealth/) | [solution.py](solutions/1791-richest-customer-wealth/solution.py) | Python |
-| [Add Two Integers](https://leetcode.com/problems/add-two-integers/) | [solution.cpp](solutions/2383-add-two-integers/solution.cpp) | C++ |
-| [Root Equals Sum Of Children](https://leetcode.com/problems/root-equals-sum-of-children/) | [solution.py](solutions/2384-root-equals-sum-of-children/solution.py) | Python |
+| # | Problem | Difficulty | Solution | Language |
+|---|---|---|---|---|
+| 412 | [Fizz Buzz](https://leetcode.com/problems/fizz-buzz/) | Easy | [solution.py](solutions/0412-fizz-buzz/solution.py) | Python |
+| 1342 | [Number of Steps to Reduce a Number to Zero](https://leetcode.com/problems/number-of-steps-to-reduce-a-number-to-zero/) | Easy | [solution.py](solutions/1342-number-of-steps-to-reduce-a-number-to-zero/solution.py) | Python |
+| 1480 | [Running Sum of 1d Array](https://leetcode.com/problems/running-sum-of-1d-array/) | Easy | [solution.py](solutions/1480-running-sum-of-1d-array/solution.py) | Python |
+| 1672 | [Richest Customer Wealth](https://leetcode.com/problems/richest-customer-wealth/) | Easy | [solution.py](solutions/1672-richest-customer-wealth/solution.py) | Python |
+| 2235 | [Add Two Integers](https://leetcode.com/problems/add-two-integers/) | Easy | [solution.cpp](solutions/2235-add-two-integers/solution.cpp) | C++ |
+| 2236 | [Root Equals Sum of Children](https://leetcode.com/problems/root-equals-sum-of-children/) | Easy | [solution.py](solutions/2236-root-equals-sum-of-children/solution.py) | Python |
 <!-- SOLUTIONS-TABLE:END -->
